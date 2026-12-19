@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ma liste de tâches</title>
+</head>
+<body>
+  <form id="formulaire">
+    <input id="tache" type="text" placeholder="Écrire une tâche">
+    <button type="submit">Ajouter</button>
+  </form>
+  <div>
+    <button type="button" data-filtre="toutes">Toutes</button>
+    <button type="button" data-filtre="en-cours">En cours</button>
+    <button type="button" data-filtre="terminees">Terminées</button>
+  </div>
+  <ul id="liste"></ul>
+  <p id="compteur"></p>
+  <script src="dist/main.js"></script>
+</body>
+</html>
